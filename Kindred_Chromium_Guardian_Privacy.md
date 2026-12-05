@@ -10,6 +10,7 @@ The extension may locally read and store:
 
 - URLs and titles of protected browser tabs and PWA-style windows
 - YouTube video and playlist identifiers needed to restore playlist context
+- Limited YouTube playlist metadata exposed by the YouTube page, only to detect and repair a missing playlist parameter
 - Protected tab/window state, such as tab order, pinned/muted state, and window bounds
 - Extension settings and recovery timestamps
 
@@ -31,7 +32,7 @@ Users can remove stored recovery information by removing the extension or cleari
 
 ## Chrome Web Store Limited Use statement
 
-The use of information received from Chrome APIs adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements. Data is used only to provide the extension's disclosed session-continuity and YouTube playlist-recovery features.
+The use of information received from Chrome APIs and YouTube pages adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements. Data is used only to provide the extension's disclosed session-continuity and YouTube playlist-recovery features.
 
 ## Contact
 
